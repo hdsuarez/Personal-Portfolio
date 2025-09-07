@@ -1,0 +1,51 @@
+/* Contenedor principal */
+.container {
+  margin: 40px;                 /* separa el portafolio del borde de la pantalla */
+  border: 2px solid black;      /* marco negro alrededor de todo */
+  padding: 20px;                /* espacio interno dentro del marco */
+  background-color: white;      /* fondo blanco dentro del portafolio */
+}
+
+/* Encabezado */
+.site-header {
+  display: flex;
+  justify-content: space-between; /* nombre a la izq, menú a la der */
+  align-items: center;
+  padding: 10px 0;
+  border-bottom: 1px solid black; /* línea inferior */
+}
+
+/* Sub-encabezado */
+.header {
+  text-align: center;
+  font-style: italic;
+  margin: 20px 0;
+}
+
+/* Contenedor de columnas */
+.columnas {
+  display: flex;
+  border: 1px solid black;
+  margin: 20px 0;
+}
+
+/* Cada columna */
+.columna {
+  flex: 1;
+  padding: 15px;
+  border-left: 1px solid black;
+  text-align: justify;
+}
+
+/* Eliminar línea de la primera columna */
+.columna:first-child {
+  border-left: none;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  margin-top: 20px;
+  padding: 10px;
+  border-top: 1px solid black;
+}
